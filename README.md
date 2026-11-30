@@ -1,5 +1,7 @@
 # Thermodynamics
 
+[![Euler-Kernel CI](https://github.comThermodynamics/actions/workflows/ci.yml/badge.svg)](https://github.comThermodynamics/actions/workflows/ci.yml)
+
 **Концентрация идей для термодинамических, энергетических и энтропийных систем.**
 
 Энергетический двойник кинематического репозитория [`Mechanics`](https://github.com).
