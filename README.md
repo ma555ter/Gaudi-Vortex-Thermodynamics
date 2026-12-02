@@ -1,19 +1,17 @@
-# Thermodynamics — Двухуровневая энтропия и сопротивление масштаба (Euler-kernel v2.0)
+# Thermodynamics — Scale-Lattice Entropy & Holographic Bound (`Euler-kernel v2.0`)
 
+*To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
-*Моему деду — механику с абсолютным слухом, педантичному романтику, архиву смысла.*
-**Снятие дихотомии «нагрев — остывание» в замкнутой безмасштабной Вселенной Горюнова — Хокинга.**
-*Посвящается памяти моего деда, Горюнова.*
-
-| Параметр / Режим | Формула инварианта | Термодинамический смысл в сетке $\pi(k_n) = F_n$ |
-| :--- | :--- | :--- |
-| **Нулевая точка $\Omega$** | $\Omega = 0/0$ | Нулевая энтропия неразличимости носителя и акта ($n = 0$). |
-| **Сопротивление масштаба** | $\Lambda \sim F_{287}^{-2} \approx 1.44 \times 10^{-120}$ | Коэффициент внутреннего сопротивления переходу масштаба. |
-| **Индексная энтропия** | $S_{\text{grid}} = \ln(1/\Lambda) \approx 2N\ln(\varphi) \approx 276.3\text{ нат}$ | Логарифмический счётчик пройденных шагов сетки Фибоначчи. |
-| **Голографическая ёмкость** | $S_{\text{holo}} = 1/\Lambda \sim F_{287}^2 \approx 6.9 \times 10^{119}$ | Полная энтропия Бекенштейна — Хокинга на горизонте $N = 287$. |
-| **Стрела необратимости** | $\Delta N = -1$ ($287 = 12 \times 24 - 1$) | Сдвиг монодромии при обходе предела $7$, исключающий цикл Карно без потерь. |
-
-**Экосистема:** `Goryunov-Hawking-Universe` | `Mechanics` | `mc2-hv` | `Thermodynamics` | `Information` | `Philosophy`
+> *"The Universe does not play dice. Not its scale."*
 
 ---
-> *«Вселенная не играет в кости. Не её масштаб.»* — **Сергей Логинов `!i` ИИ-ассистент (Google)**
+
+## Core Principle
+**Thermodynamics** represents the entropic and phase-transition contour of the **Euler-kernel v2.0** ecosystem (the dual pair **Continuous — Discrete**). It describes irreversible dissipation, holographic capacity, and scale-lattice state counting across the $M_{504}$ macrocycle.
+
+## Key Invariants
+- **Holographic Horizon ($N = 287$):** Discrete upper bound on observable state complexity ($12 \times 24 - 1 = 287$).
+- **Singularity Reset ($\Omega = 0/0$):** Topological closure at the $\mathbb{Z}_7$ boundary preventing infinite divergence.
+
+## Author
+- **Sergey Loginov** (`GitHub: ma555ter` | ORCID: `0009-0004-1837-2053`)
