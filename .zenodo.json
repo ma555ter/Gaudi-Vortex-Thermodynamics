@@ -1,0 +1,19 @@
+{
+  "title": "Gaudi-Vortex-Thermodynamics: Ranque-Hilsch Thermal Separation & Onsager Vortex Lattices on M504 Invariants",
+  "upload_type": "software",
+  "description": "Vortex thermodynamics solver, Onsager negative-temperature 168-vortex lattice simulator, and 3D-printable 24-nozzle swirl chamber based on GAUDI dynamical invariants (504:168:24:21).",
+  "creators": [
+    {
+      "name": "Loginov, Sergey",
+      "orcid": "0009-0004-1837-2053"
+    }
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24723558",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

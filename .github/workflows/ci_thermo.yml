@@ -1,0 +1,27 @@
+name: Vortex Thermodynamics CI & CAD
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install --upgrade pip && pip install cadquery
+      - name: Run Thermodynamics & Onsager Solvers
+        run: |
+          python solver/ranque_hilsch_m504.py
+          python solver/onsager_vortex_lattice.py
+      - name: Generate 3D Vortex Swirl Chamber (STEP)
+        run: python cad_vortex_tube/build_vortex_nozzle_3d.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vortex-chamber-step
+          path: cad_vortex_tube/artifacts/*.step
