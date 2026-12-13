@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Gaudi-Vortex-Thermodynamics in your research, please cite it using these metadata."
+title: "Gaudi-Vortex-Thermodynamics (the hot !i cool down): Ranque-Hilsch 21:24 Thermal Separation & Onsager T<0 Vortex Lattices"
+version: 1.0.0
+doi: 10.5281/zenodo.25024488
+date-released: 2026-12-10
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - vortex-thermodynamics
+  - ranque-hilsch-tube
+  - onsager-vortex
+  - negative-temperature
+  - psl2-7
+  - fibonacci-harmonics
+  - cad-simulation
